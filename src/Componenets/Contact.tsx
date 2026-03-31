@@ -6,7 +6,7 @@ type Status = "idle" | "sending" | "sent" | "error";
 const SCRIPT_URL =
   "https://script.google.com/macros/s/AKfycbx1jv42QcD0yBNaCUSRzv9A6AsMIkgrKroj3zp07vZTh1pGKrVF1kNX93QY9P-NlYDWbw/exec";
 
-const contactItems = [
+const contactItems: { label: string; value: string; icon: JSX.Element; href?: string }[] = [
   {
     label: "Email",
     value: "eslamabdelnasser282@gmail.com",
